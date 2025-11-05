@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Net Stock Profit Calculator (LKR)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="calculator">
+        <div class="card">
+            <header class="card-header">
+                <h1>Net Stock Profit Calculator</h1>
+                <p class="subtitle">Calculates your profit after accounting for brokerage and tax fees.</p>
+            </header>
+
+            <section class="inputs">
+                <div class="input-group">
+                    <label for="shares">Number of Shares</label>
+                    <input type="number" id="shares" value="1000" oninput="calculateProfit()" min="1">
+                </div>
+
+                <div class="input-group">
+                    <label for="buyPrice">Buy Price (LKR per Share)</label>
+                    <input type="number" id="buyPrice" value="4.50" step="0.01" oninput="calculateProfit()" min="0.01">
+                </div>
+
+                <div class="input-group">
+                    <label for="sellPrice">Sell Price (LKR per Share)</label>
+                    <input type="number" id="sellPrice" value="5.00" step="0.01" oninput="calculateProfit()" min="0.01">
+                </div>
+
+                <div class="input-group fee-group">
+                    <label for="feeRate">Total Fee Rate (%)</label>
+                    <div class="fee-input">
+                        <input type="number" id="feeRate" value="1.12" step="0.01" oninput="calculateProfit()" min="0">
+                        <span class="pct">%</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="results">
+                <h2>Results</h2>
+
+                <div class="results-card">
+                    <div class="result-row big">
+                        <span>Net Profit (LKR):</span>
+                        <span id="netProfit">0.00 LKR</span>
+                    </div>
+
+                    <div class="result-row big">
+                        <span>Net Return (% ROI):</span>
+                        <span id="netGainPercent">0.00%</span>
+                    </div>
+
+                    <hr>
+
+                    <div class="result-row small">
+                        <span>Gross Profit (Before Fees):</span>
+                        <span id="grossProfit">0.00 LKR</span>
+                    </div>
+
+                    <div class="result-row small">
+                        <span>Total Fees Paid:</span>
+                        <span id="totalFees">0.00 LKR</span>
+                    </div>
+                </div>
+
+                <div class="tx-details">
+                    <p>Buy Cost (w/ Fees): <span id="totalBuyCost">0.00 LKR</span></p>
+                    <p>Sale Proceeds (w/ Fees): <span id="totalSaleProceeds">0.00 LKR</span></p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
