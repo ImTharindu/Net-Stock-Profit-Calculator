@@ -6,7 +6,7 @@ This repository contains a single static HTML page plus a small JavaScript file 
 
 ## Files
 
-- `index.html` — Main page (now links to external `styles.css` and `script.js`).
+- `index.html` — Main page.
 - `script.js` — Externalized JavaScript that contains the calculation logic and UI wiring.
 - `styles.scss` — SCSS source (variables and styles).
 - `styles.css` — Compiled CSS (provided so the page works immediately in the browser).
@@ -24,7 +24,7 @@ The page should load and the calculator will run automatically.
 
 ## Edit styles (SCSS)
 
-If you want to edit `styles.scss` and generate `styles.css`, you can use Dart Sass.
+If you want to edit `styles.scss` and generate `styles.css` you can use Dart Sass.
 
 Option A — if you have npm:
 
@@ -48,7 +48,7 @@ Option B — download the Dart Sass executable for your platform: https://sass-l
 ## Notes
 
 - `styles.scss` is the source file. Browsers can't read SCSS directly — keep `styles.css` present (or compile it during your build step).
-- I kept both `styles.scss` and `styles.css` so the page works out-of-the-box. If you'd prefer a build-only workflow, I can add a `package.json` with an npm script to watch/compile SCSS and remove compiled CSS from source control.
+- I kept both `styles.scss` and `styles.css` so the page works out-of-the-box. If you'd prefer a build-only workflow I can add a `package.json` with an npm script to watch/compile SCSS and remove compiled CSS from source control.
 
 ## Next steps (optional)
 
@@ -58,4 +58,6 @@ Option B — download the Dart Sass executable for your platform: https://sass-l
 
 ---
 
-If you want any of the optional items implemented, tell me which one and I'll add it.
+If you want any of the optional items implemented just tell me which one and I'll add it.
+
+I just make this for fun and i need a cal to just get an idea how much gain i can get if i trade the stocks i know theres a what if cal in atrade but its sucks
